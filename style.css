@@ -1,0 +1,22 @@
+body{
+    background-color: orange;
+}
+.head{
+    color:blue
+}
+#bglime{
+    background-color: lime;
+}
+h2 span{
+    color:red
+}
+p{
+    color:white
+}
+#para{
+    color:green
+}
+p span{
+    color : black;
+    font-size: larger;
+}
